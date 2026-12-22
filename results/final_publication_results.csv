@@ -1,0 +1,4 @@
+Method,Root Cause Acc,Solution Acc,Causal Chain Acc,Grounding Score,Observed Hallucination,Mean Latency
+Model A (LLM Only),25.0%,92.5%,5.0%,98.8%,25.0%,30.44s
+Model B (Vector RAG),57.5%,85.0%,5.0%,98.8%,0.0%,24.92s
+Model C (Graph-RAG v4.2.1),75.0%,97.5%,61.7%,100.0%,0.0%,23.78s

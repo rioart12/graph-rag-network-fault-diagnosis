@@ -1,0 +1,4 @@
+Method,Mean Latency (s),Median Latency (s),Std Dev (s),Min Latency (s),Max Latency (s),P95 Latency (s)
+LLM Only,30.435,30.73,1.312,28.119,32.483,32.383
+Vector RAG,24.916,24.688,0.988,23.524,26.841,26.558
+Graph-RAG v4.2.1,23.783,23.836,0.985,22.181,25.494,25.313

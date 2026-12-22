@@ -1,0 +1,305 @@
+{
+  "total_rows": 62581,
+  "empty_or_whitespace_content_count": 12459,
+  "empty_content_pct": 19.9086,
+  "exact_duplicate_rows": 10,
+  "unique_content_count": 22897,
+  "duplicate_content_count": 39684,
+  "missing_values": {
+    "record_id": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "repo_name": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "filename": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "file_content": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "extension": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "content_length": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "line_count": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "commands_used": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "config_type": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "code_patterns": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "has_networking": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "has_automation": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "has_security": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "is_config": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "is_source": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "is_documentation": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    }
+  },
+  "extension_distribution": {
+    ".php": 13775,
+    ".sample": 7661,
+    "": 7536,
+    ".js": 7055,
+    ".patch": 4031,
+    ".html": 2823,
+    ".css": 2321,
+    ".pm": 1249,
+    ".py": 1129,
+    ".md": 1110,
+    ".scss": 990,
+    ".h": 881,
+    ".txt": 851,
+    ".xml": 795,
+    ".c": 780,
+    ".dts": 663,
+    ".go": 639,
+    ".pl": 627,
+    ".less": 626,
+    ".htm": 563,
+    ".yml": 473,
+    ".cs": 407,
+    ".ts": 390,
+    ".sh": 360,
+    ".mk": 344,
+    ".json": 326,
+    ".rb": 317,
+    ".rsc": 293,
+    ".al": 268,
+    ".pod": 264
+  },
+  "config_type_distribution": {
+    "other": 43304,
+    "interface": 4592,
+    "wireless": 3364,
+    "system": 2377,
+    "routing,system": 2080,
+    "interface,wireless": 824,
+    "monitoring": 578,
+    "firewall": 524,
+    "system,wireless": 513,
+    "routing,system,wireless": 372,
+    "firewall,interface": 283,
+    "interface,system": 220,
+    "hotspot": 207,
+    "security": 162,
+    "routing": 161,
+    "routing,interface,system": 160,
+    "interface,system,wireless": 150,
+    "routing,interface,system,wireless": 144,
+    "interface,monitoring": 140,
+    "firewall,wireless": 131,
+    "system,monitoring": 118,
+    "monitoring,wireless": 103,
+    "qos": 96,
+    "routing,system,monitoring,wireless": 77,
+    "firewall,routing,interface,system,wireless": 75,
+    "firewall,interface,wireless": 73,
+    "firewall,routing,system": 70,
+    "system,wireless,hotspot": 59,
+    "wireless,hotspot": 59,
+    "system,security": 57
+  },
+  "boolean_distributions": {
+    "is_config": {
+      "False": 61171,
+      "True": 1410
+    },
+    "is_source": {
+      "False": 39306,
+      "True": 23275
+    },
+    "is_documentation": {
+      "False": 60580,
+      "True": 2001
+    },
+    "has_networking": {
+      "False": 54611,
+      "True": 7970
+    },
+    "has_automation": {
+      "False": 57825,
+      "True": 4756
+    },
+    "has_security": {
+      "False": 62189,
+      "True": 392
+    }
+  },
+  "line_count_statistics": {
+    "min": 1.0,
+    "max": 155694.0,
+    "mean": 14.3093,
+    "median": 3.0,
+    "std": 649.7985,
+    "p25": 1.0,
+    "p50": 3.0,
+    "p75": 7.0,
+    "p90": 16.0,
+    "p95": 22.0,
+    "p99": 115.0
+  },
+  "content_length_statistics": {
+    "min": 0.0,
+    "max": 3317761.0,
+    "mean": 651.3682,
+    "median": 80.0,
+    "std": 18790.9997,
+    "p25": 22.0,
+    "p50": 80.0,
+    "p75": 244.0,
+    "p90": 627.0,
+    "p95": 925.0,
+    "p99": 5290.3999999999505
+  },
+  "repository_distribution": {
+    "Mikrotik-researcher-tools": 8266,
+    "Gestor-Log-Mikrotik-Windows": 6741,
+    "RealMikrotikBackup": 3937,
+    "IcePay": 2824,
+    "mikrotikdashboard": 2433,
+    "Simple-Mikrotik-Web-Interface": 1474,
+    "hotspotMikrotikEksternal": 1442,
+    "radius-mikrotik": 1133,
+    "MikrotikAPI-Laravel8": 984,
+    "ISP_Mikrotik_Manager": 951,
+    "MikrotikTrafficMonitor": 928,
+    "PHP-registrasi-mikrotik": 910,
+    "python_mikrotik": 791,
+    "Mikrotik_WebAPI": 791,
+    "MikrotikCenter": 754,
+    "smd-mikrotik-radius": 492,
+    "Mikrotik_Center": 491,
+    "Mikrotik-Center-PHP": 491,
+    "MikrotikHotspotBillingManager": 472,
+    "Mikrotik-Hotspot-Billing-Manager": 472
+  },
+  "top_30_commands_used": {
+    "/system identity get name": 23,
+    "/ip firewall address-list\nadd address": 21,
+    "/system clock get date": 20,
+    "/system clock get time": 19,
+    "/ip firewall layer": 16,
+    "/ip firewall filter\nadd action": 14,
+    "/system backup save name": 10,
+    "/ip firewall address-list": 9,
+    "/tool fetch url": 9,
+    "/ip firewall nat\nadd action": 8,
+    "/tool e-mail send to": 8,
+    "/ip firewall address-list add list": 8,
+    "/ip firewall address-list remove": 8,
+    "/ip firewall mangle\nadd action": 8,
+    "/system script add name": 8,
+    "/system package update set channel": 8,
+    "/queue simple add name": 7,
+    "/ip address get": 7,
+    "/ip dhcp-server lease get": 6,
+    "/interface ethernet\nset": 5,
+    "/ip firewall filter\nadd chain": 5,
+    "/system reboot": 5,
+    "/system resource get uptime": 5,
+    "/ip firewall filter add chain": 5,
+    "/system script run": 5,
+    "/ip firewall address-list get": 5,
+    "/interface ethernet find": 4,
+    "/interface monitor-traffic": 4,
+    "/ip route get": 4,
+    "/ip dns cache flush": 4
+  },
+  "top_20_code_patterns": {
+    "automation": 3702,
+    "security_config": 1052,
+    "hotspot_setup": 339,
+    "monitoring_setup": 210,
+    "api_implementation": 171,
+    "vpn_setup": 170,
+    "qos_config": 32,
+    "backup_restore": 11
+  },
+  "crosstab_is_config_x_has_networking": {
+    "false": {
+      "false": 53421,
+      "true": 1190,
+      "All": 54611
+    },
+    "true": {
+      "false": 7750,
+      "true": 220,
+      "All": 7970
+    },
+    "All": {
+      "false": 61171,
+      "true": 1410,
+      "All": 62581
+    }
+  },
+  "crosstab_is_config_x_is_source": {
+    "false": {
+      "false": 37919,
+      "true": 1387,
+      "All": 39306
+    },
+    "true": {
+      "false": 23252,
+      "true": 23,
+      "All": 23275
+    },
+    "All": {
+      "false": 61171,
+      "true": 1410,
+      "All": 62581
+    }
+  },
+  "crosstab_is_config_x_is_documentation": {
+    "false": {
+      "false": 59170,
+      "true": 1410,
+      "All": 60580
+    },
+    "true": {
+      "false": 2001,
+      "true": 0,
+      "All": 2001
+    },
+    "All": {
+      "false": 61171,
+      "true": 1410,
+      "All": 62581
+    }
+  }
+}

@@ -1,0 +1,10 @@
+Parameter,Specification
+Base Model,Qwen/Qwen3-4B-Instruct-2507
+Quantization,4-bit NF4 (BitsAndBytes)
+Fine-Tuning / LoRA,None (Zero-Shot Base Inference)
+Decoding Mode,"Greedy (temperature=0.0, do_sample=False)"
+Max New Tokens,512 tokens
+Knowledge Graph Source,"Training Set Only (N=24 cases, zero test leakage)"
+Retrieval Budget B,5 High-Confidence Triples (frozen on validation)
+Traversal Depth k,3 Hops (frozen on validation)
+Subsystem Compatibility,8x8 Domain Architectural Matrix (RFC/RouterOS)

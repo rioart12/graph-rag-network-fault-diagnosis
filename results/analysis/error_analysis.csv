@@ -1,0 +1,11 @@
+Failure Mode,LLM Only Count,Vector RAG Count,Graph-RAG Count
+1. Wrong Root Cause,29,19,10
+2. Wrong Remediation,29,16,10
+3. Missing Causal Node,38,36,18
+4. Wrong Causal Edge,36,34,15
+5. Retrieval Failure,0,12,4
+6. Graph Traversal Failure,0,0,3
+7. Context Overload,0,4,0
+8. Config Parsing Failure,0,0,0
+9. Hallucinated Explanation,10,0,0
+10. Other / No Error,11,21,30

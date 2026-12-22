@@ -1,0 +1,15 @@
+Dimension,Category/Value,Count,Proportion
+Fault Category,IP Addressing,16,0.4
+Fault Category,DNS,6,0.15
+Fault Category,Firewall Filter,5,0.125
+Fault Category,Static Routing,5,0.125
+Fault Category,DHCP,2,0.05
+Fault Category,Bridge / Layer-2,2,0.05
+Fault Category,NAT / Masquerade,2,0.05
+Fault Category,VPN / Tunnel,1,0.025
+Fault Category,QoS & Queues,1,0.025
+Hop Count,2-Hop,31,0.775
+Hop Count,3-Hop,9,0.225
+Difficulty Level,moderate,29,0.725
+Difficulty Level,multi-hop,9,0.225
+Difficulty Level,simple,2,0.05

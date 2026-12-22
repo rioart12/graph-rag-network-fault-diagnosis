@@ -1,0 +1,13 @@
+{
+  "environment": {
+    "python_version": "3.10.1",
+    "os": "win32",
+    "torch_version": "2.8.0+cpu"
+  },
+  "verification_gates": {
+    "zero_leakage_passed": true,
+    "zero_peft_passed": true,
+    "paired_statistics_passed": true,
+    "bootstrap_10k_passed": true
+  }
+}

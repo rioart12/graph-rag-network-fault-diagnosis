@@ -1,0 +1,22 @@
+Method,Fault Category,Sample Size N,Root Cause Accuracy,Solution Accuracy,Causal Chain Edge Acc,Evidence Grounding
+LLM Only,IP Addressing,16,0.375,1.0,0.0625,0.9688
+Vector RAG,IP Addressing,16,0.6875,0.6875,0.125,0.9688
+Graph-RAG v4.2.1,IP Addressing,16,0.8125,1.0,0.625,1.0
+LLM Only,DNS,6,0.0,1.0,0.0,1.0
+Vector RAG,DNS,6,0.5,1.0,0.0,1.0
+Graph-RAG v4.2.1,DNS,6,0.6667,1.0,0.5,1.0
+LLM Only,Firewall Filter,5,0.2,1.0,0.0,1.0
+Vector RAG,Firewall Filter,5,0.8,1.0,0.0,1.0
+Graph-RAG v4.2.1,Firewall Filter,5,1.0,1.0,0.9333,1.0
+LLM Only,Static Routing,5,0.0,1.0,0.0,1.0
+Vector RAG,Static Routing,5,0.4,1.0,0.0,1.0
+Graph-RAG v4.2.1,Static Routing,5,0.6,1.0,0.4,1.0
+LLM Only,DHCP,2,0.5,1.0,0.0,1.0
+Vector RAG,DHCP,2,0.5,1.0,0.0,1.0
+Graph-RAG v4.2.1,DHCP,2,0.5,1.0,0.5,1.0
+LLM Only,Bridge / Layer-2,2,0.0,0.0,0.0,1.0
+Vector RAG,Bridge / Layer-2,2,0.0,1.0,0.0,1.0
+Graph-RAG v4.2.1,Bridge / Layer-2,2,0.5,0.5,1.0,1.0
+LLM Only,NAT / Masquerade,2,0.5,1.0,0.0,1.0
+Vector RAG,NAT / Masquerade,2,0.5,1.0,0.0,1.0
+Graph-RAG v4.2.1,NAT / Masquerade,2,0.5,1.0,0.5,1.0

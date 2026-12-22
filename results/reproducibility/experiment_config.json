@@ -1,0 +1,14 @@
+{
+  "model_name": "Qwen/Qwen3-4B-Instruct-2507",
+  "quantization": "4-bit NF4",
+  "decoding": "Greedy (do_sample=False, temperature=0.0)",
+  "max_new_tokens": 512,
+  "random_seed": 42,
+  "benchmark_size_N": 40,
+  "train_cases_N": 24,
+  "source_level_separation": true,
+  "group_overlap_count": 0,
+  "retrieval_budget_B": 5,
+  "retrieval_depth_k": 3,
+  "subsystem_compatibility_active": true
+}

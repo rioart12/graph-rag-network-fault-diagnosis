@@ -1,0 +1,11 @@
+Metric,Value
+Total Records,62581.0
+Empty Content Rows,12459.0
+Unique File Contents,22897.0
+Duplicate Content Rows,39684.0
+is_config=True Rows,1410.0
+has_networking=True Rows,7970.0
+Mean Content Length (bytes),651.3682
+Median Content Length (bytes),80.0
+Mean Line Count,14.3093
+Median Line Count,3.0

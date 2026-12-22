@@ -1,0 +1,65 @@
+case_id,claimed_hops,validated_hops,is_true_multihop,unsupported_edges,required_assumptions,confidence,decision
+MTK_FI_0001,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0002,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0003,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0004,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0005,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0006,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0007,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0008,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0009,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0010,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0011,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0012,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0013,2,3,YES,None (All transitions technically justified),"Physical client connected to original port, leaving new port unconnected",MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0014,2,3,YES,None (All transitions technically justified),"Physical client connected to original port, leaving new port unconnected",MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0015,2,3,YES,None (All transitions technically justified),"Physical client connected to original port, leaving new port unconnected",MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0016,2,3,YES,None (All transitions technically justified),None (RFC 1812 unicast violation direct from configuration),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0017,2,3,YES,None (All transitions technically justified),None (RFC 1812 unicast violation direct from configuration),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0018,2,3,YES,None (All transitions technically justified),None (RFC 1812 unicast violation direct from configuration),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0019,3,4,YES,None (All transitions technically justified),No directly connected route exists for 192.0.2.0/24 (RFC 5737),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0020,3,4,YES,None (All transitions technically justified),No directly connected route exists for 192.0.2.0/24 (RFC 5737),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0021,3,4,YES,None (All transitions technically justified),No directly connected route exists for 192.0.2.0/24 (RFC 5737),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0022,3,4,YES,None (All transitions technically justified),No directly connected route exists for 192.0.2.0/24 (RFC 5737),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0023,3,4,YES,None (All transitions technically justified),No directly connected route exists for 192.0.2.0/24 (RFC 5737),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0024,3,4,YES,None (All transitions technically justified),No directly connected route exists for 192.0.2.0/24 (RFC 5737),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0025,2,3,YES,None (All transitions technically justified),No alternative route with distance < 255 exists,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0026,3,3,YES,None (All transitions technically justified),Stateful bidirectional TCP/UDP traffic traversing filter,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0027,3,3,YES,None (All transitions technically justified),Stateful bidirectional TCP/UDP traffic traversing filter,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0028,3,3,YES,None (All transitions technically justified),Stateful bidirectional TCP/UDP traffic traversing filter,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0029,2,3,YES,None (All transitions technically justified),Traffic matches filter rule selector (port/protocol),HIGH,ACCEPT_MULTIHOP
+MTK_FI_0030,2,3,YES,None (All transitions technically justified),Traffic is routed transit traffic passing between interfaces,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0031,2,3,YES,None (All transitions technically justified),Traffic is routed transit traffic passing between interfaces,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0032,2,3,YES,None (All transitions technically justified),Traffic is routed transit traffic passing between interfaces,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0033,2,3,YES,None (All transitions technically justified),Traffic is routed transit traffic passing between interfaces,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0034,2,3,YES,None (All transitions technically justified),Upstream ISP gateway drops RFC-1918 unroutable source IPs,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0035,2,3,YES,None (All transitions technically justified),Upstream ISP gateway drops RFC-1918 unroutable source IPs,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0036,3,4,YES,None (All transitions technically justified),"Client connected to LAN interface, not WAN port",MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0037,2,3,YES,None (All transitions technically justified),RouterOS DHCP server enforces subnet matching between pool and interface,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0038,2,3,YES,None (All transitions technically justified),RouterOS DHCP server enforces subnet matching between pool and interface,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0039,2,3,YES,None (All transitions technically justified),RouterOS DHCP server enforces subnet matching between pool and interface,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0040,2,3,YES,None (All transitions technically justified),RouterOS DHCP server enforces subnet matching between pool and interface,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0041,2,3,YES,None (All transitions technically justified),Router serves as primary DNS recursive resolver for LAN,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0042,2,3,YES,None (All transitions technically justified),Router serves as primary DNS recursive resolver for LAN,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0043,2,3,YES,None (All transitions technically justified),LAN clients query router DNS daemon on UDP port 53,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0044,2,3,YES,None (All transitions technically justified),LAN clients query router DNS daemon on UDP port 53,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0045,2,3,YES,None (All transitions technically justified),LAN clients query router DNS daemon on UDP port 53,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0046,2,3,YES,None (All transitions technically justified),LAN clients query router DNS daemon on UDP port 53,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0047,2,3,YES,None (All transitions technically justified),LAN clients query router DNS daemon on UDP port 53,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0048,2,3,YES,None (All transitions technically justified),Host is connected to the specific Ethernet port assigned to isolated bridge,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0049,2,3,YES,None (All transitions technically justified),Host is connected to the specific Ethernet port assigned to isolated bridge,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0050,3,4,YES,None (All transitions technically justified),Remote VPN endpoint 192.0.2.99 is unreachable over Internet,HIGH,ACCEPT_MULTIHOP
+MTK_FI_0051,2,3,YES,None (All transitions technically justified),Target traffic stream bandwidth demands exceed 8kbps threshold,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0052,2,3,YES,None (All transitions technically justified),Target traffic stream bandwidth demands exceed 8kbps threshold,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0053,2,3,YES,None (All transitions technically justified),Target traffic stream bandwidth demands exceed 8kbps threshold,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0054,2,3,YES,None (All transitions technically justified),Target traffic stream bandwidth demands exceed 8kbps threshold,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0055,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0056,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0057,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0058,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0059,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0060,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0061,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0062,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0063,2,3,YES,None (All transitions technically justified),Downstream LAN clients configured with host IP >= .3,MEDIUM,ACCEPT_MULTIHOP
+MTK_FI_0064,2,3,YES,None (All transitions technically justified),Target traffic stream bandwidth demands exceed 8kbps threshold,MEDIUM,ACCEPT_MULTIHOP

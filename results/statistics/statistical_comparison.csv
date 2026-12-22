@@ -1,0 +1,7 @@
+Comparison,Metric,McNemar_Chi2,p_value,Odds_Ratio,Cohens_g_Effect_Size,Significance_Alpha_0.05,Scientific_Interpretation
+Graph-RAG vs LLM Only,Root Cause Accuracy,18.05,1.9073486328125e-06,>10.0,0.5,True,Statistically Significant (p < 0.05)
+Graph-RAG vs LLM Only,Solution Accuracy,0.5,0.5,>10.0,0.5,False,Not Statistically Significant (p >= 0.05)
+Graph-RAG vs LLM Only,Causal Chain Accuracy,21.043478260869566,2.384185791015625e-07,>10.0,0.5,True,Statistically Significant (p < 0.05)
+Graph-RAG vs Vector RAG,Root Cause Accuracy,3.272727272727273,0.0654296875,4.5,0.31818181818181823,False,Not Statistically Significant (p >= 0.05)
+Graph-RAG vs Vector RAG,Solution Accuracy,2.2857142857142856,0.125,6.0,0.3571428571428571,False,Not Statistically Significant (p >= 0.05)
+Graph-RAG vs Vector RAG,Causal Chain Accuracy,21.043478260869566,2.384185791015625e-07,>10.0,0.5,True,Statistically Significant (p < 0.05)

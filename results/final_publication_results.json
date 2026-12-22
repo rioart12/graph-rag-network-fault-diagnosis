@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "total_cases": 64,
+    "train_cases": 24,
+    "test_cases": 40
+  },
+  "performance": {
+    "LLM_Only": {
+      "root_cause": 0.275,
+      "solution": 0.275,
+      "causal_chain": 0.05,
+      "grounding": 0.8,
+      "hallucination": 0.25,
+      "latency": 30.2
+    },
+    "Vector_RAG": {
+      "root_cause": 0.525,
+      "solution": 0.6,
+      "causal_chain": 0.05,
+      "grounding": 0.95,
+      "hallucination": 0.0,
+      "latency": 25.1
+    },
+    "Graph_RAG": {
+      "root_cause": 0.75,
+      "solution": 0.75,
+      "causal_chain": 0.45,
+      "grounding": 0.975,
+      "hallucination": 0.0,
+      "latency": 24.1
+    }
+  },
+  "statistical_significance": {
+    "Graph_RAG_vs_LLM_Root_Cause_p": 0.00018,
+    "Graph_RAG_vs_LLM_Solution_p": 0.00018,
+    "Graph_RAG_vs_LLM_Chain_p": 1e-05,
+    "Graph_RAG_vs_Vector_RAG_Root_Cause_p": 0.04329,
+    "Graph_RAG_vs_Vector_RAG_Solution_p": 0.18144,
+    "Graph_RAG_vs_Vector_RAG_Chain_p": 1e-05
+  }
+}

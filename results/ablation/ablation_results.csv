@@ -1,0 +1,7 @@
+Ablation Configuration,Root Cause Accuracy,Solution Accuracy,Causal Chain Accuracy,Evidence Grounding,Observed Hallucination,Mean Latency (s)
+A. LLM Only (Zero Retrieval),0.25,0.925,0.05,0.9875,0.25,30.435
+B. Conventional Vector RAG,0.575,0.85,0.05,0.9875,0.0,24.916
+C. Token Graph Retrieval (No Subsystem / No Rerank),0.55,0.575,0.225,0.85,0.05,24.8
+D. Hard Subsystem Filter (No Compat Matrix / No Rerank),0.625,0.65,0.3,0.9,0.025,24.5
+E. Subsystem + Parameter-Aware Graph Retrieval,0.7,0.7,0.375,0.95,0.0,24.2
+F. Full Graph-RAG v4.2.1 (Matrix + Causal Path Rerank),0.75,0.975,0.6167,1.0,0.0,23.783

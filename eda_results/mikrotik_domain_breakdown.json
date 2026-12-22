@@ -1,0 +1,50 @@
+{
+  "ip_addressing": {
+    "count": 21,
+    "pct": 9.55
+  },
+  "default_gateway_or_routes": {
+    "count": 8,
+    "pct": 3.64
+  },
+  "dhcp_server_client": {
+    "count": 5,
+    "pct": 2.27
+  },
+  "dns": {
+    "count": 3,
+    "pct": 1.36
+  },
+  "firewall_nat_filter": {
+    "count": 7,
+    "pct": 3.18
+  },
+  "vlan": {
+    "count": 0,
+    "pct": 0.0
+  },
+  "bridge": {
+    "count": 4,
+    "pct": 1.82
+  },
+  "ospf": {
+    "count": 0,
+    "pct": 0.0
+  },
+  "bgp": {
+    "count": 1,
+    "pct": 0.45
+  },
+  "wireless_wifi": {
+    "count": 4,
+    "pct": 1.82
+  },
+  "vpn_tunnels": {
+    "count": 1,
+    "pct": 0.45
+  },
+  "queues_qos": {
+    "count": 1,
+    "pct": 0.45
+  }
+}

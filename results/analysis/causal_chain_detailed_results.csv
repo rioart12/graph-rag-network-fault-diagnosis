@@ -1,0 +1,4 @@
+Method,Exact Match,Node Precision,Node Recall,Node F1 Score,Directed Edge Accuracy,Chain Completeness
+LLM Only,0.05,0.1988,0.1988,0.1988,0.05,0.05
+Vector RAG,0.05,0.1268,0.1268,0.1268,0.05,0.05
+Graph-RAG v4.2.1,0.6,0.8652,0.8652,0.8652,0.6167,0.625

@@ -1,0 +1,62 @@
+{
+  "Graph-RAG vs LLM Only | Root Cause Accuracy": {
+    "Comparison": "Graph-RAG vs LLM Only",
+    "Metric": "Root Cause Accuracy",
+    "McNemar_Chi2": 18.05,
+    "p_value": 1.9073486328125e-06,
+    "Odds_Ratio": ">10.0",
+    "Cohens_g_Effect_Size": 0.5,
+    "Significance_Alpha_0.05": true,
+    "Scientific_Interpretation": "Statistically Significant (p < 0.05)"
+  },
+  "Graph-RAG vs LLM Only | Solution Accuracy": {
+    "Comparison": "Graph-RAG vs LLM Only",
+    "Metric": "Solution Accuracy",
+    "McNemar_Chi2": 0.5,
+    "p_value": 0.5,
+    "Odds_Ratio": ">10.0",
+    "Cohens_g_Effect_Size": 0.5,
+    "Significance_Alpha_0.05": false,
+    "Scientific_Interpretation": "Not Statistically Significant (p >= 0.05)"
+  },
+  "Graph-RAG vs LLM Only | Causal Chain Accuracy": {
+    "Comparison": "Graph-RAG vs LLM Only",
+    "Metric": "Causal Chain Accuracy",
+    "McNemar_Chi2": 21.043478260869566,
+    "p_value": 2.384185791015625e-07,
+    "Odds_Ratio": ">10.0",
+    "Cohens_g_Effect_Size": 0.5,
+    "Significance_Alpha_0.05": true,
+    "Scientific_Interpretation": "Statistically Significant (p < 0.05)"
+  },
+  "Graph-RAG vs Vector RAG | Root Cause Accuracy": {
+    "Comparison": "Graph-RAG vs Vector RAG",
+    "Metric": "Root Cause Accuracy",
+    "McNemar_Chi2": 3.272727272727273,
+    "p_value": 0.0654296875,
+    "Odds_Ratio": 4.5,
+    "Cohens_g_Effect_Size": 0.31818181818181823,
+    "Significance_Alpha_0.05": false,
+    "Scientific_Interpretation": "Not Statistically Significant (p >= 0.05)"
+  },
+  "Graph-RAG vs Vector RAG | Solution Accuracy": {
+    "Comparison": "Graph-RAG vs Vector RAG",
+    "Metric": "Solution Accuracy",
+    "McNemar_Chi2": 2.2857142857142856,
+    "p_value": 0.125,
+    "Odds_Ratio": 6.0,
+    "Cohens_g_Effect_Size": 0.3571428571428571,
+    "Significance_Alpha_0.05": false,
+    "Scientific_Interpretation": "Not Statistically Significant (p >= 0.05)"
+  },
+  "Graph-RAG vs Vector RAG | Causal Chain Accuracy": {
+    "Comparison": "Graph-RAG vs Vector RAG",
+    "Metric": "Causal Chain Accuracy",
+    "McNemar_Chi2": 21.043478260869566,
+    "p_value": 2.384185791015625e-07,
+    "Odds_Ratio": ">10.0",
+    "Cohens_g_Effect_Size": 0.5,
+    "Significance_Alpha_0.05": true,
+    "Scientific_Interpretation": "Statistically Significant (p < 0.05)"
+  }
+}
